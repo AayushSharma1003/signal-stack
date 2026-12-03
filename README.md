@@ -15,11 +15,11 @@ Edxso AI Engineer Intern, Assignment 1. Built by Aayush Sharma.
 
 | | |
 |---|---|
-| Live app | `<Streamlit Cloud URL>` |
-| Demo video | `<link>` |
+| Live app | https://signal-stack-edxso.streamlit.app/ |
+| Demo video | [Watch on Google Drive](https://drive.google.com/file/d/16Rhk154P68gYv9PO34d7Xiasm7XKz8rc/view?usp=sharing) |
 | Technical documentation | [docs/TECHNICAL_DOCUMENTATION.md](docs/TECHNICAL_DOCUMENTATION.md) |
 | Cost statement | [docs/COST_STATEMENT.md](docs/COST_STATEMENT.md) |
-| Test evidence | [docs/TEST_EVIDENCE.md](docs/TEST_EVIDENCE.md) |
+| Test evidence | [docs/TEST_EVIDENCE.md](docs/TEST_EVIDENCE.md) · screenshots in [docs/screenshots/](docs/screenshots/) |
 | Sample reports | [docs/sample_reports/](docs/sample_reports/) (MeetUniversity, Razorpay, Mamaearth) |
 
 ## What is demonstrated
