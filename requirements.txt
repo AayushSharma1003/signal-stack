@@ -1,0 +1,13 @@
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+python-dotenv>=1.0
+requests>=2.31
+openai>=1.40
+ddgs>=9.0
+feedparser>=6.0
+trafilatura>=1.12
+pandas>=2.0
+openpyxl>=3.1
+pypdf>=4.0
+streamlit>=1.38
+markdown>=3.5

@@ -1,0 +1,52 @@
+# Signal Stack scheduler.
+# Runs every hour; each company's own Settings (brief day/time/time zone, monitoring and audit frequency)
+# decide whether its weekly brief or monthly source audit is due. Every job is logged in the database
+# (JobRun) so failures show up in the dashboard; a crashed tick also fails this workflow run.
+# Manual trigger: Actions -> "Signal Stack scheduler" -> Run workflow (choose a job and company).
+name: Signal Stack scheduler
+
+on:
+  schedule:
+    - cron: "17 * * * *"          # hourly, off the top of the hour
+  workflow_dispatch:
+    inputs:
+      job:
+        description: "due | weekly | audit"
+        default: "due"
+        required: true
+      company:
+        description: "Company name (for weekly / audit)"
+        required: false
+
+concurrency:
+  group: signalstack-scheduler
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      LLM_PROVIDERS: groq,gemini
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Scheduler tick
+        if: github.event_name == 'schedule' || inputs.job == 'due'
+        run: python -m scripts.run --due
+      - name: Manual weekly brief
+        if: github.event_name == 'workflow_dispatch' && inputs.job == 'weekly'
+        run: python -m scripts.run --weekly --name "${{ inputs.company }}"
+      - name: Manual source audit
+        if: github.event_name == 'workflow_dispatch' && inputs.job == 'audit'
+        run: python -m scripts.run --audit --name "${{ inputs.company }}"
+      - name: Recent job history
+        if: always()
+        run: python -m scripts.run --jobs || true

@@ -1,0 +1,88 @@
+ticket_date,channel,product_category,issue_theme,rating,resolved
+2026-09-03,website,face care,no visible results,4,no
+2026-09-05,Amazon,face care,no visible results,4,yes
+2026-09-05,Flipkart,baby care,leaking pump,3,yes
+2026-09-06,Amazon,hair care,no visible results,4,yes
+2026-09-07,Nykaa,face care,damaged package,2,yes
+2026-09-09,website,hair care,delivery delay,4,no
+2026-09-11,Flipkart,face care,skin irritation / breakout,5,yes
+2026-09-11,website,baby care,leaking pump,4,yes
+2026-09-13,Blinkit,hair care,hair fall continued,4,yes
+2026-09-14,Nykaa,face care,skin irritation / breakout,4,no
+2026-09-16,Blinkit,baby care,rash / redness,3,no
+2026-09-17,website,baby care,delivery delay,2,yes
+2026-09-18,Flipkart,face care,no visible results,5,yes
+2026-09-19,Blinkit,baby care,fragrance too strong,2,yes
+2026-09-20,Flipkart,hair care,delivery delay,3,no
+2026-09-21,Amazon,face care,damaged package,4,yes
+2026-09-21,Amazon,hair care,damaged package,4,no
+2026-09-22,Flipkart,baby care,fragrance too strong,5,no
+2026-09-22,website,face care,sticky or white cast,4,yes
+2026-09-23,Nykaa,hair care,hair fall continued,3,yes
+2026-09-25,Flipkart,hair care,damaged package,5,no
+2026-09-26,Amazon,hair care,delivery delay,2,yes
+2026-09-28,Nykaa,face care,no visible results,5,yes
+2026-09-29,website,face care,damaged package,1,yes
+2026-10-01,Flipkart,face care,sticky or white cast,2,no
+2026-10-02,Amazon,hair care,damaged package,4,yes
+2026-10-02,Blinkit,hair care,delivery delay,5,yes
+2026-10-04,Flipkart,face care,skin irritation / breakout,4,no
+2026-10-05,website,face care,delivery delay,2,yes
+2026-10-06,Blinkit,face care,skin irritation / breakout,2,yes
+2026-10-07,Blinkit,face care,sticky or white cast,2,yes
+2026-10-07,Blinkit,baby care,fragrance too strong,3,no
+2026-10-11,website,hair care,damaged package,2,yes
+2026-10-11,Amazon,baby care,rash / redness,2,yes
+2026-10-13,website,hair care,damaged package,1,no
+2026-10-13,Amazon,hair care,damaged package,2,yes
+2026-10-14,website,face care,sticky or white cast,2,yes
+2026-10-14,Blinkit,hair care,hair fall continued,2,no
+2026-10-15,website,face care,skin irritation / breakout,4,no
+2026-10-15,website,face care,skin irritation / breakout,4,no
+2026-10-16,Amazon,face care,sticky or white cast,1,yes
+2026-10-17,Flipkart,face care,damaged package,2,no
+2026-10-20,Nykaa,baby care,leaking pump,5,yes
+2026-10-20,Nykaa,baby care,fragrance too strong,3,no
+2026-10-21,website,face care,damaged package,1,no
+2026-10-24,Nykaa,baby care,rash / redness,5,yes
+2026-10-25,Flipkart,face care,sticky or white cast,4,no
+2026-10-27,Amazon,hair care,no visible results,2,yes
+2026-10-28,Nykaa,face care,delivery delay,2,no
+2026-10-29,website,baby care,fragrance too strong,1,yes
+2026-10-30,Amazon,face care,skin irritation / breakout,4,yes
+2026-10-31,Blinkit,hair care,delivery delay,4,yes
+2026-11-02,Flipkart,baby care,delivery delay,4,yes
+2026-11-03,website,face care,no visible results,4,yes
+2026-11-04,Flipkart,baby care,fragrance too strong,5,yes
+2026-11-05,Amazon,hair care,no visible results,5,yes
+2026-11-06,Nykaa,face care,sticky or white cast,3,yes
+2026-11-06,Amazon,hair care,damaged package,2,no
+2026-11-08,Amazon,hair care,damaged package,2,yes
+2026-11-08,Amazon,face care,delivery delay,1,no
+2026-11-09,website,face care,no visible results,5,yes
+2026-11-10,Flipkart,baby care,fragrance too strong,3,yes
+2026-11-12,Nykaa,face care,damaged package,1,no
+2026-11-13,Blinkit,face care,delivery delay,3,no
+2026-11-13,Amazon,face care,damaged package,1,no
+2026-11-14,Flipkart,face care,damaged package,3,no
+2026-11-14,Blinkit,hair care,no visible results,1,no
+2026-11-15,website,baby care,leaking pump,4,yes
+2026-11-16,Nykaa,baby care,fragrance too strong,4,yes
+2026-11-17,Amazon,baby care,fragrance too strong,4,yes
+2026-11-17,Nykaa,face care,delivery delay,1,yes
+2026-11-18,Amazon,face care,no visible results,2,no
+2026-11-19,Flipkart,baby care,fragrance too strong,3,yes
+2026-11-20,website,face care,no visible results,1,yes
+2026-11-22,Amazon,face care,sticky or white cast,3,yes
+2026-11-22,website,face care,no visible results,4,yes
+2026-11-23,Flipkart,face care,delivery delay,2,no
+2026-11-23,Blinkit,face care,delivery delay,1,yes
+2026-11-24,Flipkart,hair care,damaged package,5,no
+2026-11-25,Amazon,hair care,delivery delay,4,yes
+2026-11-25,Nykaa,face care,delivery delay,3,no
+2026-11-26,website,baby care,fragrance too strong,4,yes
+2026-11-26,Flipkart,face care,no visible results,1,yes
+2026-11-27,Amazon,face care,no visible results,1,yes
+2026-11-28,Amazon,baby care,fragrance too strong,5,yes
+2026-11-30,Nykaa,face care,damaged package,3,yes
+2026-11-30,Flipkart,baby care,leaking pump,5,yes
